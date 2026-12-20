@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.pt
+*.pth
+*.npz
+results*/
+!results/
+!results/*.json
+.DS_Store

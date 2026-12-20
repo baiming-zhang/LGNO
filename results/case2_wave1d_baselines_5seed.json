@@ -1,0 +1,342 @@
+{
+  "elapsed_sec": 1020.99,
+  "summary": [
+    {
+      "kind": "loinn",
+      "dof": 617,
+      "tf_l2_mean": 0.017635876685380934,
+      "tf_l2_sd": 0.0011347175188625945,
+      "c_complete": 5,
+      "c_l2_mean": 134.34065320952027,
+      "c_l2_sd": 264.7793735848456,
+      "i_complete": 4,
+      "i_l2_mean": null,
+      "i_l2_sd": null
+    },
+    {
+      "kind": "deeponet",
+      "dof": 1046,
+      "tf_l2_mean": 0.41349194645881654,
+      "tf_l2_sd": 0.008928036514610393,
+      "c_complete": 5,
+      "c_l2_mean": 3.187170681915352,
+      "c_l2_sd": 1.4898090359139566,
+      "i_complete": 5,
+      "i_l2_mean": 2.4817513230559944,
+      "i_l2_sd": 0.6663326572851471
+    },
+    {
+      "kind": "gno",
+      "dof": 695,
+      "tf_l2_mean": 0.10345411822199821,
+      "tf_l2_sd": 0.05210186196333661,
+      "c_complete": 0,
+      "c_l2_mean": null,
+      "c_l2_sd": null,
+      "i_complete": 0,
+      "i_l2_mean": null,
+      "i_l2_sd": null
+    },
+    {
+      "kind": "cno",
+      "dof": 653,
+      "tf_l2_mean": 0.020743262395262717,
+      "tf_l2_sd": 0.0015608124471095013,
+      "c_complete": 5,
+      "c_l2_mean": 0.09005491860252626,
+      "c_l2_sd": 0.024718826224191172,
+      "i_complete": 5,
+      "i_l2_mean": 12.09383858512653,
+      "i_l2_sd": 20.62583363014332
+    },
+    {
+      "kind": "fno_matched",
+      "dof": 692,
+      "tf_l2_mean": 0.018691081926226615,
+      "tf_l2_sd": 0.002572738882359334,
+      "c_complete": 4,
+      "c_l2_mean": null,
+      "c_l2_sd": null,
+      "i_complete": 2,
+      "i_l2_mean": null,
+      "i_l2_sd": null
+    }
+  ],
+  "raw": [
+    {
+      "kind": "loinn",
+      "seed": 42,
+      "dof": 617,
+      "train_sec": 65.24,
+      "tf_l2": 0.01617235690355301,
+      "fin_c": true,
+      "cont_l2": 0.043508438485575646,
+      "fin_i": true,
+      "ind_l2": 0.1621590858250245
+    },
+    {
+      "kind": "loinn",
+      "seed": 43,
+      "dof": 617,
+      "train_sec": 35.26,
+      "tf_l2": 0.01654837094247341,
+      "fin_c": true,
+      "cont_l2": 0.047817343474233574,
+      "fin_i": true,
+      "ind_l2": 0.16608189175731408
+    },
+    {
+      "kind": "loinn",
+      "seed": 44,
+      "dof": 617,
+      "train_sec": 34.87,
+      "tf_l2": 0.018970761448144913,
+      "fin_c": true,
+      "cont_l2": 0.053041857591951624,
+      "fin_i": true,
+      "ind_l2": 0.13644525225017315
+    },
+    {
+      "kind": "loinn",
+      "seed": 45,
+      "dof": 617,
+      "train_sec": 46.54,
+      "tf_l2": 0.01878798007965088,
+      "fin_c": true,
+      "cont_l2": 7.6926048355853265,
+      "fin_i": true,
+      "ind_l2": 581.9899729504841
+    },
+    {
+      "kind": "loinn",
+      "seed": 46,
+      "dof": 617,
+      "train_sec": 26.56,
+      "tf_l2": 0.017699914053082466,
+      "fin_c": true,
+      "cont_l2": 663.8662935724643,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "deeponet",
+      "seed": 42,
+      "dof": 1046,
+      "train_sec": 30.13,
+      "tf_l2": 0.4206092357635498,
+      "fin_c": true,
+      "cont_l2": 2.3886199434653124,
+      "fin_i": true,
+      "ind_l2": 1.9992646670676921
+    },
+    {
+      "kind": "deeponet",
+      "seed": 43,
+      "dof": 1046,
+      "train_sec": 28.48,
+      "tf_l2": 0.4039970934391022,
+      "fin_c": true,
+      "cont_l2": 5.760969059175112,
+      "fin_i": true,
+      "ind_l2": 3.2750590362895635
+    },
+    {
+      "kind": "deeponet",
+      "seed": 44,
+      "dof": 1046,
+      "train_sec": 27.77,
+      "tf_l2": 0.4272579550743103,
+      "fin_c": true,
+      "cont_l2": 2.7016971295891725,
+      "fin_i": true,
+      "ind_l2": 2.8332876910482327
+    },
+    {
+      "kind": "deeponet",
+      "seed": 45,
+      "dof": 1046,
+      "train_sec": 28.63,
+      "tf_l2": 0.40909960865974426,
+      "fin_c": true,
+      "cont_l2": 3.7187381175421548,
+      "fin_i": true,
+      "ind_l2": 2.8629380546917966
+    },
+    {
+      "kind": "deeponet",
+      "seed": 46,
+      "dof": 1046,
+      "train_sec": 27.62,
+      "tf_l2": 0.4064958393573761,
+      "fin_c": true,
+      "cont_l2": 1.3658291598050054,
+      "fin_i": true,
+      "ind_l2": 1.4382071661826887
+    },
+    {
+      "kind": "gno",
+      "seed": 42,
+      "dof": 695,
+      "train_sec": 51.28,
+      "tf_l2": 0.05440168455243111,
+      "fin_c": false,
+      "cont_l2": null,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "gno",
+      "seed": 43,
+      "dof": 695,
+      "train_sec": 49.63,
+      "tf_l2": 0.17658214271068573,
+      "fin_c": false,
+      "cont_l2": null,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "gno",
+      "seed": 44,
+      "dof": 695,
+      "train_sec": 48.45,
+      "tf_l2": 0.15376532077789307,
+      "fin_c": false,
+      "cont_l2": null,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "gno",
+      "seed": 45,
+      "dof": 695,
+      "train_sec": 48.7,
+      "tf_l2": 0.05011674016714096,
+      "fin_c": false,
+      "cont_l2": null,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "gno",
+      "seed": 46,
+      "dof": 695,
+      "train_sec": 48.07,
+      "tf_l2": 0.08240470290184021,
+      "fin_c": false,
+      "cont_l2": null,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "cno",
+      "seed": 42,
+      "dof": 653,
+      "train_sec": 36.7,
+      "tf_l2": 0.01823372393846512,
+      "fin_c": true,
+      "cont_l2": 0.04402819684703298,
+      "fin_i": true,
+      "ind_l2": 5.892377547261621
+    },
+    {
+      "kind": "cno",
+      "seed": 43,
+      "dof": 653,
+      "train_sec": 38.1,
+      "tf_l2": 0.02175813913345337,
+      "fin_c": true,
+      "cont_l2": 0.09472609462935644,
+      "fin_i": true,
+      "ind_l2": 1.0288286808201965
+    },
+    {
+      "kind": "cno",
+      "seed": 44,
+      "dof": 653,
+      "train_sec": 37.29,
+      "tf_l2": 0.02219184674322605,
+      "fin_c": true,
+      "cont_l2": 0.09921428610666268,
+      "fin_i": true,
+      "ind_l2": 0.20759961997826712
+    },
+    {
+      "kind": "cno",
+      "seed": 45,
+      "dof": 653,
+      "train_sec": 37.81,
+      "tf_l2": 0.01959295943379402,
+      "fin_c": true,
+      "cont_l2": 0.0936503702076674,
+      "fin_i": true,
+      "ind_l2": 0.21258993133130183
+    },
+    {
+      "kind": "cno",
+      "seed": 46,
+      "dof": 653,
+      "train_sec": 37.3,
+      "tf_l2": 0.02193964272737503,
+      "fin_c": true,
+      "cont_l2": 0.11865564522191187,
+      "fin_i": true,
+      "ind_l2": 53.12779714624127
+    },
+    {
+      "kind": "fno_matched",
+      "seed": 42,
+      "dof": 692,
+      "train_sec": 42.39,
+      "tf_l2": 0.02025134302675724,
+      "fin_c": true,
+      "cont_l2": 52855.72170746186,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "fno_matched",
+      "seed": 43,
+      "dof": 692,
+      "train_sec": 40.15,
+      "tf_l2": 0.018447844311594963,
+      "fin_c": false,
+      "cont_l2": null,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "fno_matched",
+      "seed": 44,
+      "dof": 692,
+      "train_sec": 40.79,
+      "tf_l2": 0.014423834159970284,
+      "fin_c": true,
+      "cont_l2": 0.28182926753127646,
+      "fin_i": true,
+      "ind_l2": 9.835776089547911
+    },
+    {
+      "kind": "fno_matched",
+      "seed": 45,
+      "dof": 692,
+      "train_sec": 41.22,
+      "tf_l2": 0.018161196261644363,
+      "fin_c": true,
+      "cont_l2": 0.5955408616657709,
+      "fin_i": false,
+      "ind_l2": null
+    },
+    {
+      "kind": "fno_matched",
+      "seed": 46,
+      "dof": 692,
+      "train_sec": 40.96,
+      "tf_l2": 0.02217119187116623,
+      "fin_c": true,
+      "cont_l2": 24.052712824887305,
+      "fin_i": true,
+      "ind_l2": 4819.831431174766
+    }
+  ]
+}
