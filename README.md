@@ -162,11 +162,11 @@ python run_lgno.py statistics --check
 | `results/case2_wave1d_baselines_5seed.json` | Case 2 (1D Dissipative Wave) 5-seed external baselines (`LOINN`, `CNO`, `DeepONet`, `FNO`, `GNO`; LGNO and Local MLP live in `case9_spectral3d_and_ablations_5seed.json`) |
 | `results/case4_burgers2d_5seed.json` | Case 4 (2D Burgers) 5-seed 7-model cohort |
 | `results/case5_gpe_and_case10_baselines.json` | Case 5 (2D GPE), Case 7 LGNO (`hidden=20`), Case 10 5-seed external baselines |
-| `results/case7_gray_scott_baselines_5seed.json` | Case 7 (2D Gray–Scott) 5-seed external baselines (`LOINN`, `CNO`, `DeepONet`, `FNO`) |
+| `results/case7_gray_scott_baselines_5seed.json` | Case 7 (2D Gray–Scott) 5-seed external baselines (`LOINN`, `CNO`, `GNO`, `MLPConv`, `DeepONet`, `FNO`) |
 | `results/case8_snlse_and_audits_5seed.json` | Case 8 (2D SNLSE) 18-model comparison (Table D.3), OLS audits (Table S.6) & Wave Jacobian diagnostics (Table S.1) |
 | `results/case8_snlse_lowamp_zero.json` | Case 8 weak-field (`1.0× → 0.01×`) and 200-step `0.1×` RK4 sweep (Supplementary Table S.3) |
 | `results/case9_spectral3d_and_ablations_5seed.json` | Case 9 (3D Spectral Schrödinger) & 1D Wave / 3D mechanism ablations (Supplementary Table S.6) |
-| `results/case9_3d_capacity_ablation_3seed.json` | Case 9 capacity sweep & AdamW weight-decay ablation (Supplementary Table S.4; `fno3d_tiny` here is the 578-param sub-LGNO FNO) |
+| `results/case9_3d_capacity_ablation_3seed.json` | Case 9 capacity sweep & AdamW weight-decay ablation (Supplementary Table S.4: `fno3d_wd0` `37,250` params at `wd=0`, `wd=1e-2`, `wd=1e-1`, sub-LGNO `fno3d_tiny` `578` params, medium `fno3d_small` `4,010`, `lgno7_large`, and `mlp7_large`) |
 | `results/case9_3d_noise_robustness_3seed.json` | Case 9 observation-noise robustness, Protocols A, B1 & B2 (Supplementary Table S.5) |
 | `results/case10_ols_and_case8_envelope.json` | Case 10 exact FP64 7-pt OLS ceilings (`8.89e-8`, Table S.6) & Case 8 $|\psi|$ amplitude envelope |
 | `results/controls_zero_cal_mlp.json` | Zero-state-subtracted MLP controls, Cases 2 & 8 (Table D.4) |
