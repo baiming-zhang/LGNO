@@ -1,6 +1,6 @@
-"""Standalone reproducibility suite for exact FP64 OLS audits (Table D.9),
-1D Dissipative Wave Jacobian stability diagnostics (Table D.3), and
-five-component architectural mechanism ablations (Table D.9).
+"""Standalone reproducibility suite for exact FP64 OLS audits (Supplementary Table S.6),
+1D Dissipative Wave Jacobian stability diagnostics (Supplementary Table S.1), and
+five-component architectural mechanism ablations (Supplementary Table S.6).
 
 Usage examples:
   python run_ablations_and_audits.py --only all
@@ -15,7 +15,6 @@ import argparse
 import importlib.util
 import json
 import sys
-import time
 from itertools import combinations_with_replacement
 from pathlib import Path
 
@@ -175,7 +174,7 @@ def _load_or_generate_burgers_fields(
 
 
 # =========================================================================
-# 1. Exact FP64 Closed-Form OLS Audits (Table D.8)
+# 1. Exact FP64 Closed-Form OLS Audits (Supplementary Table S.6)
 # =========================================================================
 class WaveOLSWrapper(nn.Module):
     def __init__(self, shifts: tuple[int, ...], degree: int, W: np.ndarray) -> None:
@@ -288,7 +287,7 @@ def run_ols_audits(device: torch.device, burgers_train: Path | None, burgers_tes
 
 
 def run_discrete_schrodinger_ols(data_dir: Path, fit_stride: int = 5) -> dict:
-    """Exact FP64 7-pt OLS ceilings for Case 10 (3D Discrete Graph Schrodinger, Table D.9)."""
+    """Exact FP64 7-pt OLS ceilings for Case 10 (3D Discrete Graph Schrodinger, Supplementary Table S.6)."""
     tr_p = data_dir / "train" / "train_dataset.pt"
     te_p = data_dir / "test" / "test_dataset.pt"
     if not tr_p.is_file():

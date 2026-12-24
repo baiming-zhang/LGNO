@@ -100,7 +100,7 @@ def compute_primary_cohort() -> list[dict]:
         (
             "Case 5: 2D Gross-Pitaevskii (vs CNO)",
             "LGNO (370)", c510["case5_gpe_2d"]["lgno"]["test_l2"]["values"],
-            "CNO (432)", c510["case5_gpe_2d"]["cno"]["test_l2"]["values"],
+            "CNO (502)", c510["case5_gpe_2d"]["cno"]["test_l2"]["values"],
         ),
         (
             "Case 6: 2D Autonomous Navier-Stokes (unseen RK4 vs MLPConv)",
@@ -110,7 +110,7 @@ def compute_primary_cohort() -> list[dict]:
         (
             "Case 7: 2D Gray-Scott (unseen 80-IC T=150 vs LOINN)",
             "LGNO (1556)", [r["i150_l2"] for r in c510["case7_gray_scott_lgno_h20"]["per_seed"]],
-            "LOINN (1662)", [r["i150_l2"] for r in c7["raw_gs"] if r["kind"] == "loinn"],
+            "LOINN (1706)", [r["i150_l2"] for r in c7["raw_gs"] if r["kind"] == "loinn"],
         ),
         (
             "Case 8: 2D Saturable NLSE (unseen 4-IC vs GNO)",

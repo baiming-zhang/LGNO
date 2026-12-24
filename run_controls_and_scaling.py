@@ -28,7 +28,6 @@ import numpy as np
 from scipy import stats
 import torch
 import torch.nn as nn
-import torch.nn.functional as F
 
 UPSTREAM = Path(__file__).resolve().parent
 if str(UPSTREAM) not in sys.path:

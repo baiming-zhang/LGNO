@@ -221,6 +221,7 @@ def _fit_one(args: tuple[int, str, int, int, int]) -> dict:
 
     return {
         "case": f"lap{dim}d",
+        "m_funcs": m_funcs,
         "method": method,
         "seed": seed,
         "dof": real_dof(model),
@@ -256,12 +257,14 @@ def main() -> None:
     summary = []
     for dim in (1, 2):
         case_name = f"lap{dim}d"
+        m_main = 64 if dim == 1 else 32
         for m in [x for x in methods if not (dim == 2 and x in ("moment5", "lgno5_unproj"))]:
-            rs = [r for r in records if r["case"] == case_name and r["method"] == m]
+            rs = [r for r in records if r["case"] == case_name and r["m_funcs"] == m_main and r["method"] == m]
             l2s = [r["l2"] for r in rs]
             ts = [r["train_sec"] for r in rs]
             row = {
                 "case": case_name,
+                "m_funcs": m_main,
                 "method": m,
                 "dof": rs[0]["dof"],
                 "l2_mean": float(np.mean(l2s)),
@@ -269,11 +272,33 @@ def main() -> None:
                 "train_sec_mean": float(np.mean(ts)),
             }
             summary.append(row)
-            print(f"[{case_name}] {m:10s} dof={row['dof']:3d} l2={row['l2_mean']:.5f}+-{row['l2_sd']:.5f} time={row['train_sec_mean']:.2f}s")
+            print(f"[{case_name} M={m_main}] {m:10s} dof={row['dof']:3d} l2={row['l2_mean']:.5f}+-{row['l2_sd']:.5f} time={row['train_sec_mean']:.2f}s")
+
+    cross_grid_m16 = {}
+    for m in ("lgno", "lgno5_unproj", "moment5"):
+        rs = [r for r in records if r["case"] == "lap1d" and r["m_funcs"] == 16 and r["method"] == m]
+        cross_grid_m16[m] = {
+            "dof": rs[0]["dof"],
+            "errors": {
+                str(nt): {
+                    "mean": float(np.mean([r["cross_grid"][str(nt)] for r in rs])),
+                    "std": float(np.std([r["cross_grid"][str(nt)] for r in rs], ddof=0)),
+                }
+                for nt in (32, 64, 128, 256)
+            },
+        }
 
     out_file = args.output / "summary.json"
     out_file.write_text(
-        json.dumps({"elapsed_sec": round(time.monotonic() - t0, 2), "summary": summary, "raw": records}, indent=2),
+        json.dumps(
+            {
+                "elapsed_sec": round(time.monotonic() - t0, 2),
+                "summary": summary,
+                "cross_grid_m16": cross_grid_m16,
+                "raw": records,
+            },
+            indent=2,
+        ),
         encoding="utf-8",
     )
     print(f"Saved {out_file}")

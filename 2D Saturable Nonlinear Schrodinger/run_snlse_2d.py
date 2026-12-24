@@ -4,7 +4,7 @@ Evaluates non-polynomial, spatially inhomogeneous Hamiltonian prediction:
     H_nl(psi; V) = -kappa * Laplacian(psi) + (V(x,y) + g * |psi|^2 / (1 + sigma * |psi|^2)) * psi
 generated via an independent 2D Fourier spectral Strang split-step solver (zero FD overlap).
 
-Includes all 18 evaluations from Table D.5:
+Includes all 18 evaluations from Table D.3:
   - 7 closed-form FP64 OLS / polynomial / amplitude-spline regressions:
       ols_linear_9pt (9), ols_linear_9pt_plus_V (10), ols_quad_11 (77), ols_cubic_11 (363),
       ols_phase_equiv_cubic (11), ols_phase_equiv_quintic (12), spline_phase_equiv_26 (26)

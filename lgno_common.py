@@ -46,6 +46,7 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="1D & 2D Analytic Laplacian",
         implementation="run_laplacian_lbfgs.py",
         description="1D and 2D analytic Laplacian stencil recovery (Adam+L-BFGS)",
+        output_flag="--output",
     ),
     LGNOCase(
         key="wave-1d",
@@ -53,6 +54,7 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="1D Dissipative Wave",
         implementation="run_dissipative_wave.py",
         description="1D periodic dissipative wave propagation (RK4 rollout & integrator sweep)",
+        output_flag="--output",
     ),
     LGNOCase(
         key="burgers-2d",
@@ -60,6 +62,9 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="2D Burgers",
         implementation="run_burgers_2d.py",
         description="2D periodic Burgers operator (512^2, uniform 5-seed strict >=DOF)",
+        train_flag="--train-data",
+        test_flag="--test-data",
+        output_flag="--output",
     ),
     LGNOCase(
         key="gpe-2d-folded",
@@ -67,6 +72,9 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="2D Gross-Pitaevskii",
         implementation="run_gpe_2d.py",
         description="2D Gross-Pitaevskii folded LGNO (64^2, FP64 Adam+L-BFGS, 5-seed)",
+        train_flag="--train-data",
+        test_flag="--test-data",
+        output_flag="--output",
     ),
     LGNOCase(
         key="navier-stokes-2d",
@@ -74,6 +82,7 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="2D Navier-Stokes",
         implementation="run_autonomous_ns_2d.py",
         description="2D autonomous incompressible Navier-Stokes vorticity-streamfunction (32^2, leakage-free)",
+        output_flag="--output",
     ),
     LGNOCase(
         key="gray-scott-2d",
@@ -81,6 +90,7 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="2D Gray-Scott",
         implementation="run_gray_scott.py",
         description="2D Gray-Scott reaction-diffusion rate learning and RK4 rollout",
+        output_flag="--output",
     ),
     LGNOCase(
         key="snlse-2d",
@@ -88,6 +98,7 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="2D Saturable Nonlinear Schrodinger",
         implementation="run_snlse_2d.py",
         description="2D saturable nonlinear Schrodinger 18-evaluation benchmark",
+        output_flag="--output",
     ),
     LGNOCase(
         key="spectral-schrodinger-3d",
@@ -95,13 +106,15 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="3D Spectral Schrodinger",
         implementation="run_spectral_schrodinger.py",
         description="3D Fourier spectral Schrodinger matched-DOF and capacity benchmark",
+        output_flag="--output",
     ),
     LGNOCase(
         key="noise-robustness-3d",
         aliases=("noise-3d", "robustness-3d"),
         case_dir="3D Spectral Schrodinger",
         implementation="run_noise_robustness.py",
-        description="3D observation-noise robustness ablation (Protocol A & Protocol B)",
+        description="3D observation-noise robustness ablation (Protocols A, B1, and B2)",
+        output_flag="--output",
     ),
     LGNOCase(
         key="perturbed-harmonic-3d",
@@ -109,6 +122,9 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir="3D Schrodinger (Perturbed Harmonic)",
         implementation="run_discrete_schrodinger_3d.py",
         description="3D discrete perturbed-harmonic Schrodinger operator (prior-free folded LGNO, held-out 1000-4999)",
+        train_flag="--train-data",
+        test_flag="--test-data",
+        output_flag="--output",
     ),
     LGNOCase(
         key="ablations-audits",
@@ -116,6 +132,7 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir=".",
         implementation="run_ablations_and_audits.py",
         description="Exact FP64 OLS audits, 1D Wave stability diagnostics, and mechanism ablations",
+        output_flag="--output",
     ),
     LGNOCase(
         key="controls-scaling",
@@ -130,6 +147,7 @@ CASES: tuple[LGNOCase, ...] = (
         case_dir=".",
         implementation="compute_statistics.py",
         description="Independent Welch t-tests, exact Mann-Whitney U tests, and Holm-Bonferroni corrections",
+        output_flag="--output",
     ),
 )
 
